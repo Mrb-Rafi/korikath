@@ -1,0 +1,8 @@
+<svg class="hero-ribbon" viewBox="0 0 480 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brand pattern: a sand ribbon winding across green and blue panels">
+  <rect x="0" y="0" width="230" height="300" fill="#2BC193"/>
+  <rect x="230" y="0" width="250" height="520" fill="#5368E0"/>
+  <rect x="380" y="0" width="100" height="110" fill="#E66D50"/>
+  <rect x="0" y="300" width="230" height="220" fill="#001A49"/>
+  <circle cx="115" cy="410" r="66" fill="#FFDD50"/>
+  <path d="M40 60 C 120 40, 170 110, 230 160 S 330 120, 360 210 S 300 380, 410 520" fill="none" stroke="#F4E8D0" stroke-width="44" stroke-linecap="round"/>
+</svg>

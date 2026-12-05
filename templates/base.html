@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<link rel="license" href="{{licence}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Korikath Knowledge">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta name="theme-color" content="#001A49">
+<link rel="icon" href="/assets/img/logo/logo_secondary.svg" type="image/svg+xml">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css?v={{v}}">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Korikath Knowledge, home">
+      <img src="/assets/img/logo/logo_primary.svg" alt="" width="64" height="64">
+      <span>Korikath Knowledge</span>
+    </a>
+    <nav aria-label="Main"><ul class="nav">{{nav}}</ul></nav>
+  </div>
+</header>
+<main id="main">
+{{body}}
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="/assets/img/logo/logo_primary_white.svg" alt="Korikath Knowledge" width="96" height="96">
+      <p>The organisation behind a family of independent volunteer communities creating open knowledge, free for anyone to use.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <p class="label">Explore</p>
+      <ul>{{nav}}</ul>
+    </nav>
+    <div class="footer-contact">
+      <p class="label">Contact</p>
+      <p><a href="mailto:contact@korikath.org">contact@korikath.org</a></p>
+    </div>
+  </div>
+  <div class="container footer-licence">
+    <p>Except where otherwise noted, content on this site is licensed under a <a rel="license" href="{{licence}}">Creative Commons Attribution-ShareAlike 4.0 International licence</a> (CC BY-SA 4.0). <a href="/licence/">How to reuse it</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
