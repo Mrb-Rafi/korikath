@@ -1,7 +1,7 @@
 ---
 title: Licence
 description: Everything on the Korikath Knowledge website is licensed under CC BY-SA 4.0. Here is what you can do with it and how to credit us.
-art: icons/icon_open_knowledge_movement
+art: graphics/support
 ---
 
 *licence*
