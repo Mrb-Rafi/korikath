@@ -1,6 +1,6 @@
 ---
 title: Korikath Knowledge
-description: Korikath Knowledge gives its family of independent volunteer communities the organisational support to create open knowledge that lasts, with a focus on innovation, sustainability, youth, human rights, freedom of speech and digital safety.
+description: Korikath Knowledge gives its family of independent volunteer communities the organisational support to create open knowledge that lasts. It is human-centric and focuses on innovation, sustainability, youth, human rights, freedom of speech and digital safety.
 art: ribbon
 ---
 
@@ -26,7 +26,11 @@ Korikath Knowledge is the organisation behind a family of independent volunteer 
 
 ## What sets us _apart_
 
-Many organisations support open knowledge. We focus on innovation and sustainability, and we take five commitments seriously.
+Many organisations support open knowledge. We put people first, focus on innovation and sustainability, and take four more commitments seriously.
+
+### Human-centric
+
+We care for our people. The volunteers of Korikath are at the centre of every plan, every project and every programme we run.
 
 ### Innovation
 
@@ -48,7 +52,7 @@ Open knowledge needs the freedom to document and share. We stand by our voluntee
 
 We protect our volunteers' privacy and safety, online and in the field, and teach them to protect themselves.
 
-<!-- CHECK: the five card texts are my wording; replace with Korikath Knowledge's own if it has them. -->
+<!-- CHECK: the card texts other than Human-centric are my wording; replace with Korikath Knowledge's own if it has them. -->
 
 ## Our _projects_
 
