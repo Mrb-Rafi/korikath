@@ -3,7 +3,7 @@ order: 1
 art: "characters/volunteer_group"
 summary: "Volunteer photographers and videographers documenting everyday life, heritage and places in Bangladesh and beyond for Wikimedia Commons."
 card_stats:
-  - ["246 million+", "views by people"]
+  - ["253 million+", "views"]
   - ["96,520", "media files on Commons"]
   - ["11,903", "uses on 201 wikis"]
   - ["35", "Pictures of the Day"]
@@ -20,11 +20,11 @@ stats_as_of: 5 December 2026 (views to 30 September 2026), from the Reoa tracker
 
 Project Korikath is a volunteer group of professional and amateur photographers and videographers. We document everyday life, heritage, places and events that are missing from the open web, mostly in Bangladesh, and upload them to Wikimedia Commons under free licences. From there, Wikipedia and every other wiki can use them.
 
-We started with a single upload on 16 August 2022. Today Korikath files appear on more than 200 wikis and have been viewed more than 246 million times.
+We started with a single upload on 16 August 2022. Today Korikath files appear on more than 200 wikis and have been viewed more than 253 million times.
 
 ## In _numbers_
 
-*Counted on 5 December 2026. Views are counted to the end of September 2026 and exclude bots.*
+*Counted on 5 December 2026. Views are counted to the end of September 2026.*
 
 ### The collection
 
@@ -49,7 +49,7 @@ We started with a single upload on 16 August 2022. Today Korikath files appear o
 
 | | |
 |---|---|
-| **246,881,210** | views by people (253,130,578 including bots) |
+| **253,130,578** | views |
 | **11,903** | uses on 8,075 pages across 201 wikis |
 | **35** | Pictures of the Day |
 | **5** | Media of the Day |

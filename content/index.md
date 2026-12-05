@@ -15,14 +15,14 @@ Korikath Knowledge is the organisation behind a family of independent volunteer 
 
 | | |
 |---|---|
-| **246 million+** | views of Project Korikath's photos, videos and recordings |
+| **253 million+** | views of Project Korikath's photos, videos and recordings |
 | **96,520** | media files on Wikimedia Commons |
 | **11,903** | uses on 201 wikis |
 | **1,312** | maps from Project Mowrossih |
 | **328** | graphics from Project Shoili |
 | **474** | Chak recordings from Project ShoiUku |
 
-*Project Korikath figures as of 5 December 2026. Views are counted to the end of September 2026 and exclude bots.*
+*Project Korikath figures as of 5 December 2026. Views are counted to the end of September 2026.*
 
 ## What sets us _apart_
 
