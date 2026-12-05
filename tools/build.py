@@ -20,7 +20,7 @@ CONTENT = ROOT / "content"
 TEMPLATE = ROOT / "templates" / "base.html"
 SITE_URL = "https://korikath.org"
 LICENCE_URL = "https://creativecommons.org/licenses/by-sa/4.0/"
-ASSET_VERSION = "6"
+ASSET_VERSION = "7"
 
 NAV = [("Home", "/"), ("Projects", "/projects/"), ("Licence", "/licence/")]
 TYPE_LABEL = {"flagship": "flagship project", "special": "special project"}
