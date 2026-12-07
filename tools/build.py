@@ -330,12 +330,14 @@ def main() -> None:
             .replace("{{v}}", ASSET_VERSION)
             .replace("{{nav}}", nav_html(p["url"]))
             .replace("{{body}}", render_page(fm, p["md"], ctx))
+            # hidden pages (e.g. /docs/) stay out of search engines and the sitemap
+            .replace("{{robots}}", '<meta name="robots" content="noindex, nofollow, noarchive">' + chr(10) if fm.get("hidden") else "")
         )
         dest = out_path(p["url"])
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page, encoding="utf-8", newline="\n")
         print("wrote", dest.relative_to(ROOT))
-    urls = "".join(f"<url><loc>{SITE_URL}{p['url']}</loc></url>" for p in pages)
+    urls = "".join(f"<url><loc>{SITE_URL}{p['url']}</loc></url>" for p in pages if not p["fm"].get("hidden"))
     (ROOT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n',
         encoding="utf-8",
